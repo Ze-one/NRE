@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "week_id": 1,
+    "section_type": "configuration_workbench",
+    "title": "Week 1 Switching Build Lab",
+    "environment_type": "containerlab",
+    "containerlab_template_path": "/opt/edmapra-nre/templates/week1-switching-build/topology.clab.yml",
+    "topology_json_path": "/opt/edmapra-nre/templates/week1-switching-build/topology.json",
+    "validation_script_path": "/opt/edmapra-nre/templates/week1-switching-build/validate.sh",
+    "duration_minutes": 120,
+    "max_attempts": 3,
+    "image_policy": "Never",
+    "is_active": true,
+    "created_at": "2026-01-01T00:00:00Z",
+    "updated_at": "2026-01-01T00:00:00Z"
+  }
+]

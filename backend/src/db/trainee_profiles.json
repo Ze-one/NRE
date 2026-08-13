@@ -1,0 +1,22 @@
+[
+  {
+    "id": "tp-1781882416442",
+    "user_id": "u-1781882416354",
+    "preferred_track": "Advanced Networking Readiness",
+    "skill_level": "Intermediate",
+    "learning_mode": "Online",
+    "program_duration": "8 Weeks",
+    "current_experience": "I have network basics.",
+    "has_used_packet_tracer": false,
+    "has_used_eve_ng": false,
+    "has_used_gns3": false,
+    "has_configured_vlans": true,
+    "has_configured_routing": false,
+    "goal_statement": "Become confident in enterprise networking.",
+    "nre_access_status": "pending_approval",
+    "approved_by": null,
+    "approved_at": null,
+    "created_at": "2026-06-19T15:20:16.354Z",
+    "updated_at": "2026-06-19T15:20:16.354Z"
+  }
+]

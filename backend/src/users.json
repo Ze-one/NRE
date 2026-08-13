@@ -1,0 +1,52 @@
+[
+  {
+    "id": "u-42",
+    "email": "jean.marc@edmapra.test",
+    "role": "trainee",
+    "track": "Advanced Networking Readiness",
+    "unlockAll": true,
+    "full_name": "Jean Marc",
+    "account_status": "active",
+    "password_hash": null,
+    "created_at": "2026-06-19T14:41:01.172Z",
+    "updated_at": "2026-06-22T09:09:06.371Z",
+    "last_login_at": "2026-06-22T09:09:06.371Z"
+  },
+  {
+    "id": "u-17",
+    "email": "nadia.mentor@edmapra.test",
+    "role": "mentor",
+    "track": "Mentor Review Team",
+    "unlockAll": false,
+    "full_name": "Nadia Kouam",
+    "account_status": "active",
+    "password_hash": null,
+    "created_at": "2026-06-19T14:41:01.172Z",
+    "updated_at": "2026-06-19T14:41:01.172Z"
+  },
+  {
+    "id": "u-01",
+    "email": "admin@edmapra.test",
+    "role": "admin",
+    "track": "Platform Administration",
+    "unlockAll": true,
+    "full_name": "Admin Console",
+    "account_status": "active",
+    "password_hash": null,
+    "created_at": "2026-06-19T14:41:01.172Z",
+    "updated_at": "2026-06-22T06:56:33.420Z",
+    "last_login_at": "2026-06-22T06:56:33.420Z"
+  },
+  {
+    "id": "u-1781882416354",
+    "full_name": "Test User",
+    "email": "test.user@edmapra.test",
+    "phone": null,
+    "password_hash": "$2a$10$n3SN.N.uZ9rtOwWqoeBlrum2TX2niWCERAM75miAEyqDH5hFqaZ12",
+    "role": "trainee",
+    "account_status": "active",
+    "last_login_at": "2026-06-19T15:22:41.143Z",
+    "created_at": "2026-06-19T15:20:16.354Z",
+    "updated_at": "2026-06-19T15:22:41.143Z"
+  }
+]

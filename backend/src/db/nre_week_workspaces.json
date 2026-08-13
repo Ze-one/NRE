@@ -1,0 +1,247 @@
+[
+  {
+    "weekId": 1,
+    "week": {
+      "id": 1,
+      "weekNumber": 1,
+      "title": "Switching and Switchport Security",
+      "difficulty": "Intermediate",
+      "estimatedTime": "3–5 hours",
+      "status": "in_progress",
+      "progress": 25,
+      "mentorApprovalRequired": true
+    },
+    "nextAction": {
+      "label": "Continue Design Studio",
+      "target": "/nre/trainee/weeks/1/design-studio"
+    },
+    "sections": [
+      {
+        "id": 1,
+        "type": "scenario_brief",
+        "title": "Scenario Brief",
+        "description": "Read the business problem and mission requirements.",
+        "status": "completed",
+        "isLocked": false,
+        "progress": 100,
+        "estimatedDuration": "10–15 min",
+        "readinessCategories": ["Professional Understanding", "Operational Awareness"],
+        "cta": {
+          "label": "Review Brief",
+          "enabled": true,
+          "target": "/nre/trainee/weeks/1/brief"
+        },
+        "lockReason": null,
+        "required": true,
+        "preview": [
+          "Business context",
+          "Technical problem",
+          "Expected outcome",
+          "Constraints",
+          "Success criteria",
+          "Evidence required"
+        ]
+      },
+      {
+        "id": 2,
+        "type": "design_studio",
+        "title": "Design Studio",
+        "description": "Create the topology, VLAN plan, addressing plan, and security design.",
+        "status": "available",
+        "isLocked": false,
+        "progress": 0,
+        "estimatedDuration": "30–45 min",
+        "readinessCategories": ["Design Thinking", "Documentation Quality", "Security Awareness"],
+        "cta": {
+          "label": "Open Design Studio",
+          "enabled": true,
+          "target": "/nre/trainee/weeks/1/design-studio"
+        },
+        "lockReason": "Read the Scenario Brief first.",
+        "required": true,
+        "preview": [
+          "Draw topology",
+          "Define VLAN table",
+          "Define addressing plan",
+          "Define switch port assignments",
+          "Explain security approach"
+        ]
+      },
+      {
+        "id": 3,
+        "type": "configuration_workbench",
+        "title": "Configuration Workbench",
+        "description": "Launch the private lab, configure devices, validate progress, and prepare evidence.",
+        "status": "locked",
+        "isLocked": true,
+        "progress": 0,
+        "estimatedDuration": "60–120 min",
+        "readinessCategories": ["Configuration Accuracy", "Verification Discipline", "Operational Discipline"],
+        "cta": {
+          "label": "Locked",
+          "enabled": false,
+          "target": "/nre/trainee/weeks/1/configuration-workbench"
+        },
+        "lockReason": "Submit your Design Studio before opening the lab.",
+        "required": true,
+        "preview": [
+          "Run lab",
+          "View topology",
+          "Open terminal",
+          "Configure devices",
+          "Run validation",
+          "Submit evidence"
+        ]
+      },
+      {
+        "id": 4,
+        "type": "troubleshooting_arena",
+        "title": "Troubleshooting Arena",
+        "description": "Diagnose a broken lab, identify the root cause, apply a fix, and document the incident.",
+        "status": "locked",
+        "isLocked": true,
+        "progress": 0,
+        "estimatedDuration": "45–90 min",
+        "readinessCategories": ["Troubleshooting Reasoning", "Operational Discipline", "Verification Discipline", "Professional Communication"],
+        "cta": {
+          "label": "Locked",
+          "enabled": false,
+          "target": "/nre/trainee/weeks/1/troubleshooting-arena"
+        },
+        "lockReason": "Pass Configuration Workbench to unlock the troubleshooting lab.",
+        "required": true,
+        "preview": [
+          "Problem report",
+          "Affected users",
+          "Symptoms",
+          "Available commands",
+          "Root cause answer",
+          "Fix explanation",
+          "Validation result",
+          "Incident note"
+        ]
+      },
+      {
+        "id": 5,
+        "type": "security_hardening",
+        "title": "Security & Hardening",
+        "description": "Apply access-layer security controls and document the defensive approach.",
+        "status": "locked",
+        "isLocked": true,
+        "progress": 0,
+        "estimatedDuration": "30–60 min",
+        "readinessCategories": ["Security Awareness", "Configuration Accuracy", "Professional Judgment"],
+        "cta": {
+          "label": "Locked",
+          "enabled": false,
+          "target": "/nre/trainee/weeks/1/security-hardening"
+        },
+        "lockReason": "Complete Troubleshooting Arena before hardening the lab.",
+        "required": true,
+        "preview": [
+          "Disable unused ports",
+          "Configure port security",
+          "Use secure management",
+          "Disable Telnet",
+          "Restrict management access",
+          "Explain security choices"
+        ]
+      },
+      {
+        "id": 6,
+        "type": "operations_report",
+        "title": "Operations Report",
+        "description": "Summarize implementation, verification, corrections, and recommendations in a professional report.",
+        "status": "locked",
+        "isLocked": true,
+        "progress": 0,
+        "estimatedDuration": "20–40 min",
+        "readinessCategories": ["Documentation Quality", "Professional Communication", "Operational Discipline"],
+        "cta": {
+          "label": "Locked",
+          "enabled": false,
+          "target": "/nre/trainee/weeks/1/operations-report"
+        },
+        "lockReason": "Finish Configuration, Troubleshooting, and Security sections first.",
+        "required": true,
+        "preview": [
+          "Network implemented",
+          "Main devices",
+          "VLANs created",
+          "Security controls applied",
+          "Verification tests",
+          "Problems encountered",
+          "Final status",
+          "Recommendation"
+        ]
+      },
+      {
+        "id": 7,
+        "type": "evidence_submission",
+        "title": "Evidence Submission",
+        "description": "Upload required proof of work and attach validation results for mentor review.",
+        "status": "available",
+        "isLocked": false,
+        "progress": 0,
+        "estimatedDuration": "15–30 min",
+        "readinessCategories": ["Verification Discipline", "Documentation Quality", "Operational Discipline"],
+        "cta": {
+          "label": "Submit Evidence",
+          "enabled": true,
+          "target": "/nre/trainee/weeks/1/evidence"
+        },
+        "lockReason": "Evidence upload is available once required technical sections are complete.",
+        "required": true,
+        "preview": [
+          "Topology screenshot",
+          "Command outputs",
+          "Validation result",
+          "Incident report",
+          "Operations report",
+          "Configuration explanation"
+        ]
+      },
+      {
+        "id": 8,
+        "type": "mentor_feedback",
+        "title": "Mentor Feedback",
+        "description": "View mentor comments, corrections, scores, and next-step guidance for this week.",
+        "status": "under_review",
+        "isLocked": false,
+        "progress": 0,
+        "estimatedDuration": "Review only",
+        "readinessCategories": ["Professional Growth", "Readiness Improvement", "Communication"],
+        "cta": {
+          "label": "View Feedback",
+          "enabled": true,
+          "target": "/nre/trainee/weeks/1/feedback"
+        },
+        "lockReason": "Await mentor review after submission.",
+        "required": true,
+        "preview": [
+          "What went well",
+          "What is missing",
+          "Required correction",
+          "Readiness impact",
+          "Final decision"
+        ]
+      }
+    ],
+    "mentorDecision": {
+      "state": "Under Review",
+      "score": 78,
+      "summary": "Your design is logical and your configuration setup is strong. Mentor review is pending full validation and evidence attachment.",
+      "feedback": {
+        "whatWentWell": "VLAN planning and management isolation are clear.",
+        "whatIsMissing": "Guest isolation evidence and port-security output are still required.",
+        "requiredCorrection": "Add topology screenshot, ping validation, and port-security output before final approval.",
+        "readinessImpact": "Complete evidence submission to move the week to mentor review pass."
+      }
+    },
+    "recentActivity": [
+      { "label": "Scenario Brief reviewed", "detail": "The mission brief was acknowledged.", "time": "10 minutes ago" },
+      { "label": "Design Studio opened", "detail": "Design Studio is available and awaiting submission.", "time": "2 hours ago" },
+      { "label": "Evidence submission prepared", "detail": "Required evidence checklist is visible to the trainee.", "time": "Yesterday" }
+    ]
+  }
+]

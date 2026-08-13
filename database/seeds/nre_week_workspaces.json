@@ -1,0 +1,61 @@
+[
+  {
+    "weekId": 1,
+    "week": {
+      "id": 1,
+      "weekNumber": 1,
+      "title": "Switching and Switchport Security",
+      "difficulty": "Intermediate",
+      "estimatedTime": "3–5 hours",
+      "status": "in_progress",
+      "progress": 25,
+      "mentorApprovalRequired": true
+    },
+    "nextAction": {
+      "label": "Continue Design Studio",
+      "target": "/nre/trainee/weeks/1/design-studio"
+    },
+    "sections": [
+      {
+        "id": 1,
+        "type": "scenario_brief",
+        "title": "Scenario Brief",
+        "description": "Read the business problem and mission requirements.",
+        "status": "completed",
+        "isLocked": false,
+        "progress": 100,
+        "estimatedDuration": "10–15 min",
+        "readinessCategories": ["Professional Understanding", "Operational Awareness"],
+        "cta": { "label": "Review Brief", "enabled": true, "target": "/nre/trainee/weeks/1/brief" }
+      },
+      {
+        "id": 2,
+        "type": "design_studio",
+        "title": "Design Studio",
+        "description": "Create the topology, VLAN plan, addressing plan, and security design.",
+        "status": "available",
+        "isLocked": false,
+        "progress": 0,
+        "estimatedDuration": "30–45 min",
+        "readinessCategories": ["Design Thinking", "Documentation Quality"],
+        "cta": { "label": "Open Design Studio", "enabled": true, "target": "/nre/trainee/weeks/1/design-studio" }
+      }
+    ],
+    "mentorDecision": {
+      "state": "Under Review",
+      "score": 78,
+      "summary": "Your design is logical and your configuration setup is strong. Mentor review is pending full validation and evidence attachment.",
+      "feedback": {
+        "whatWentWell": "VLAN planning and management isolation are clear.",
+        "whatIsMissing": "Guest isolation evidence and port-security output are still required.",
+        "requiredCorrection": "Add topology screenshot, ping validation, and port-security output before final approval.",
+        "readinessImpact": "Complete evidence submission to move the week to mentor review pass."
+      }
+    },
+    "recentActivity": [
+      { "label": "Scenario Brief reviewed", "detail": "The mission brief was acknowledged.", "time": "10 minutes ago" },
+      { "label": "Design Studio opened", "detail": "Design Studio is available and awaiting submission.", "time": "2 hours ago" },
+      { "label": "Evidence submission prepared", "detail": "Required evidence checklist is visible to the trainee.", "time": "Yesterday" }
+    ]
+  }
+]
